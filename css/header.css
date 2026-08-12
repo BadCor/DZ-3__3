@@ -1,0 +1,45 @@
+.header {
+    background: #F9F8F4;
+    color: #242424;
+    height: 75px;
+}
+
+.header__nav-title {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    white-space: nowrap;
+    margin: 15px;
+}
+
+.header__nav {
+    display: flex;
+    gap: 425px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.header__nav-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    list-style: none;
+
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.header__nav-list__item-link {
+    color: #242424;
+}
+
+.header__nav-btn {
+    display: flex;
+    gap: 31px;
+    width: 21px;
+    height: 24px;
+    margin: 15px;
+}

@@ -1,0 +1,37 @@
+.banner {
+    background: url(/img/image\ 24.png) no-repeat;
+    height: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+.txt {
+    margin-top: 239px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 60px;                                                   
+}
+
+.banner__button {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    background: transparent;
+    border: 2px solid #EEEEEE;
+    padding: 27px 106px;
+}
+
+.banner__title {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 74px;
+}
+
+.banner__txt {
+    font-family: "Share Tech Mono";
+    font-weight: 400;
+    font-size: 24px;
+}
