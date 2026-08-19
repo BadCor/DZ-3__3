@@ -1,6 +1,6 @@
 .footer {
     background: #F9F8F4;
-    height: 344px;
+    min-height: 344px;
     border: 2px solid #242424;
 }
 
@@ -9,13 +9,15 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 108px;
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 40px clamp(15px, 6vw, 108px);
 }
 
 .footer__nav-list {
     display: flex;
     align-items: center;
-    gap: 236px;
+    gap: clamp(1.063rem, 0.892rem + 0.85vw, 1.5rem);
     list-style: none;
 }
 

@@ -1,14 +1,14 @@
 .banner {
-    background: url(/img/image\ 24.png) no-repeat;
-    height: 1000px;
+    background: url("../img/image 24.png") center / cover no-repeat;
+    min-height: 700px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 60px;
+    color: #F9F8F4;
 }
 
 .txt {
-    margin-top: 239px;
+    padding: clamp(130px, 18vw, 239px) 0 80px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -16,22 +16,26 @@
 }
 
 .banner__button {
+    display: inline-block;
     font-family: "Share Tech Mono", sans-serif;
     font-weight: 400;
     font-size: 24px;
     background: transparent;
     border: 2px solid #EEEEEE;
-    padding: 27px 106px;
+    padding: 22px 70px;
+    color: #F9F8F4;
 }
 
 .banner__title {
     font-family: "Share Tech Mono", sans-serif;
     font-weight: 400;
-    font-size: 74px;
+    font-size: clamp(2.125rem, 1.149rem + 4.88vw, 4.625rem);
+    line-height: 1.1;
 }
 
 .banner__txt {
     font-family: "Share Tech Mono";
     font-weight: 400;
-    font-size: 24px;
+    font-size: clamp(16px, 1.8vw, 24px);
+    line-height: 1.45;
 }

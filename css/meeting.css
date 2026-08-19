@@ -22,4 +22,141 @@
 
 body {
     background: #F9F8F4;
+    color: #242424;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+
+
+
+
+
+@media (max-width: 900px) {
+    .header__nav {
+        flex-wrap: wrap;
+    }
+
+    .header__nav-list {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 8px 0;
+        font-size: 18px;
+    }
+
+    .shop__grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(3, 400px);
+        margin-bottom: 80px;
+    }
+
+    .shop__grid-info:nth-child(2) {
+        grid-column: auto;
+        grid-row: auto;
+        height: 400px;
+    }
+
+    .bestsellers__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+        margin-bottom: 80px;
+    }
+
+    .bestsellers__grid-info {
+        height: 620px;
+    }
+
+    .footer__content {
+        gap: 36px;
+        flex-wrap: wrap;
+    }
+
+    .footer__nav-list {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 560px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .header__nav-list {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        font-size: 16px;
+    }
+
+    .banner {
+        min-height: 620px;
+    }
+
+    .txt {
+        gap: 32px;
+    }
+
+    .banner__button {
+        width: 100%;
+        padding: 18px 24px;
+        text-align: center;
+    }
+
+    .shop__title {
+        font-size: 32px;
+        margin-bottom: 24px;
+    }
+
+    .shop_info, .name, .price {
+        font-size: 20px;
+    }
+
+    .shop__txt {
+        margin-bottom: 40px;
+        line-height: 1.5;
+    }
+
+    .shop__grid {
+        grid-template-rows: repeat(3, 360px);
+    }
+
+    .shop__grid-info, .shop__grid-info:nth-child(2) {
+        height: 360px;
+    }
+
+    .bestsellers__grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .bestsellers__grid-info {
+        height: 560px;
+        padding: 16px;
+    }
+
+    .salesale__skitka {
+        width: 84px;
+        height: 44px;
+        font-size: 18px;
+    }
+
+    .bg {
+        width: 44px;
+        height: 44px;
+    }
+
+    .salesale__btn {
+        gap: 12px;
+    }
+
+    .footer__nav-list {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 18px 28px;
+    }
 }

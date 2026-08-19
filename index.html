@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Feng Shui — Clay Pot Collection</title>
     <link rel="stylesheet" href="./css/meeting.css">
 </head>
 
-<body>
+<body id="home">
 
     <header class="header">
 
@@ -21,26 +21,26 @@
                 <ul class="header__nav-list">
 
                     <li class="header__nav-list__item">
-                        <a href="#" class="header__nav-list__item-link">Home</a>
+                        <a href="#home" class="header__nav-list__item-link">Home</a>
                     </li>
 
                     <li class="header__nav-list__item">
-                        <a href="#" class="header__nav-list__item-link">Shop</a>
+                        <a href="#shop" class="header__nav-list__item-link">Shop</a>
                     </li>
 
                     <li class="header__nav-list__item">
-                        <a href="#" class="header__nav-list__item-link">About</a>
+                        <a href="#about" class="header__nav-list__item-link">About</a>
                     </li>
 
                     <li class="header__nav-list__item">
-                        <a href="#" class="header__nav-list__item-link">Contact</a>
+                        <a href="#contact" class="header__nav-list__item-link">Contact</a>
                     </li>
 
                 </ul>
 
                 <div class="header__nav-btn">
-                    <img src="./img/shop.svg" alt="">
-                    <img src="./img/btn.svg" alt="">
+                    <a href="#shop" aria-label="Open shop"><img src="./img/shop.svg" alt=""></a>
+                    <a class="header__menu-button" href="#shop" aria-label="Browse the collection"><img src="./img/btn.svg" alt=""></a>
                 </div>
 
             </nav>
@@ -49,7 +49,7 @@
 
     </header>
 
-    <div class="banner">
+    <section class="banner">
 
         <div class="container">
 
@@ -68,21 +68,21 @@
                     and <br> create a space for prosperity.
                 </p>
 
-                <button class="banner__button">
+                <a class="banner__button" href="#shop">
                     Show
-                </button>
+                </a>
 
             </div>
 
         </div>
 
-    </div>
+    </section>
 
     <main class="main">
 
         <div class="container">
 
-            <div class="shop">
+            <section class="shop" id="shop">
 
                 <p class="shop__title">SHOP</p>
 
@@ -97,7 +97,7 @@
                     allows you to choose the pot that will become part of your unique energy.
                 </p>
 
-            </div>
+            </section>
 
 
             <div class="shop__grid">
@@ -206,7 +206,7 @@
 
             </div>
 
-            <div class="shop">
+            <section class="shop" id="bestsellers">
 
                 <p class="shop__title">Bestsellers</p>
 
@@ -218,7 +218,7 @@
                     These products perfectly combine Feng Shui aesthetics, quality, and style.
                 </p>
 
-            </div>
+            </section>
 
 
             <div class="bestsellers__grid">
@@ -236,11 +236,11 @@
                             <div class="salesale__btn">
 
                                 <div class="bg">
-                                    <img src="/img/shoppol.svg" alt="">
+                                    <img src="./img/shoppol.svg" alt="">
                                 </div>
 
                                 <div class="bg">
-                                    <img src="/img/btn.svg" alt="">
+                                    <img src="./img/btn.svg" alt="">
                                 </div>
 
                             </div>
@@ -292,11 +292,11 @@
                             <div class="salesale__btn">
 
                                 <div class="bg">
-                                    <img src="/img/shop.svg" alt="">
+                                    <img src="./img/shop.svg" alt="">
                                 </div>
 
                                 <div class="bg">
-                                    <img src="/img/Vector.svg" alt="">
+                                    <img src="./img/Vector.svg" alt="">
                                 </div>
 
                             </div>
@@ -348,11 +348,11 @@
                             <div class="salesale__btn">
 
                                 <div class="bg">
-                                    <img src="/img/shop.svg" alt="">
+                                    <img src="./img/shop.svg" alt="">
                                 </div>
 
                                 <div class="bg">
-                                    <img src="/img/btn.svg" alt="">
+                                    <img src="./img/btn.svg" alt="">
                                 </div>
 
                             </div>
@@ -404,11 +404,11 @@
                             <div class="salesale__btn">
 
                                 <div class="bg">
-                                    <img src="/img/shop.svg" alt="">
+                                    <img src="./img/shop.svg" alt="">
                                 </div>
 
                                 <div class="bg">
-                                    <img src="/img/Vector.svg" alt="">
+                                    <img src="./img/Vector.svg" alt="">
                                 </div>
 
                             </div>
@@ -460,11 +460,11 @@
                             <div class="salesale__btn">
 
                                 <div class="bg">
-                                    <img src="/img/shop.svg" alt="">
+                                    <img src="./img/shop.svg" alt="">
                                 </div>
 
                                 <div class="bg">
-                                    <img src="/img/btn.svg" alt="">
+                                    <img src="./img/btn.svg" alt="">
                                 </div>
 
                             </div>
@@ -516,11 +516,11 @@
                             <div class="salesale__btn">
 
                                 <div class="bg">
-                                    <img src="/img/shoppol.svg" alt="">
+                                    <img src="./img/shoppol.svg" alt="">
                                 </div>
 
                                 <div class="bg">
-                                    <img src="/img/btn.svg" alt="">
+                                    <img src="./img/btn.svg" alt="">
                                 </div>
 
                             </div>
@@ -561,7 +561,7 @@
 
             </div>
 
-            <div class="shop">
+            <section class="shop" id="about">
 
                 <p class="shop__title">About us</p>
 
@@ -576,34 +576,34 @@
                     also beneficial for your home.
                 </p>
 
-                <img src="./img/aboutus.png" alt="">
+                <img class="about__image" src="./img/aboutus.png" alt="Handcrafted clay pots">
 
-            </div>
+            </section>
 
         </div>
 
     </main>
 
-    <footer class="footer">
+    <footer class="footer" id="contact">
 
         <div class="footer__content">
 
             <ul class="footer__nav-list">
 
                 <li class="footer__nav-item">
-                    <a href="#" class="footer__nav-link">Home</a>
+                    <a href="#home" class="footer__nav-link">Home</a>
                 </li>
 
                 <li class="footer__nav-item">
-                    <a href="#" class="footer__nav-link">Shop</a>
+                    <a href="#shop" class="footer__nav-link">Shop</a>
                 </li>
 
                 <li class="footer__nav-item">
-                    <a href="#" class="footer__nav-link">About</a>
+                    <a href="#about" class="footer__nav-link">About</a>
                 </li>
 
                 <li class="footer__nav-item">
-                    <a href="#" class="footer__nav-link">Contact</a>
+                    <a href="#contact" class="footer__nav-link">Contact</a>
                 </li>
 
             </ul>
@@ -622,7 +622,7 @@
                     </a>
 
                     <a href="#">
-                        <img src="./img/x.svg" alt="">
+                        <img src="./img/X.svg" alt="">
                     </a>
                 </div>
 
